@@ -1,0 +1,877 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Курсоры для сайта психолога</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            color: #333;
+            min-height: 100vh;
+            line-height: 1.6;
+            cursor: none !important;
+        }
+
+        button,
+        .action-btn,
+        .cursor-btn,
+        .interactive-card {
+            cursor: pointer !important;
+        }
+
+        input,
+        textarea,
+        .form-input {
+            cursor: text !important;
+        }
+
+        .feature-item {
+            cursor: pointer !important;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 30px 20px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+            padding: 40px 20px;
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            color: #2c3e50;
+            font-size: 2.8rem;
+            margin-bottom: 15px;
+            font-weight: 300;
+        }
+
+        .subtitle {
+            color: #7f8c8d;
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto 30px;
+        }
+
+        .cursor-selector {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 12px;
+            margin: 30px 0;
+            padding: 25px;
+            background: rgba(255, 255, 255, 0.8);
+            border-radius: 15px;
+        }
+
+        .cursor-btn {
+            padding: 12px 24px;
+            background: #3498db;
+            color: white;
+            border: none;
+            border-radius: 50px;
+            font-size: 1rem;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            box-shadow: 0 4px 6px rgba(52, 152, 219, 0.2);
+        }
+
+        .cursor-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 7px 14px rgba(52, 152, 219, 0.3);
+            background: #2980b9;
+        }
+
+        .cursor-btn.active {
+            background: #1f639b;
+            transform: scale(1.05);
+            box-shadow: 0 0 20px rgba(52, 152, 219, 0.4);
+        }
+
+        .content-section {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 20px;
+            padding: 50px;
+            margin: 40px 0;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+        }
+
+        .section-title {
+            color: #2c3e50;
+            font-size: 2rem;
+            margin-bottom: 30px;
+            text-align: center;
+            position: relative;
+            padding-bottom: 15px;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 3px;
+            background: linear-gradient(90deg, #3498db, #2ecc71);
+            border-radius: 3px;
+        }
+
+        .interactive-elements {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .interactive-card {
+            background: white;
+            border-radius: 15px;
+            padding: 35px;
+            border: 2px solid transparent;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.05);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .interactive-card:hover {
+            border-color: #3498db;
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: 0 20px 40px rgba(52, 152, 219, 0.15);
+        }
+
+        .card-header {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .card-icon {
+            font-size: 2.5rem;
+            color: #3498db;
+        }
+
+        .card-title {
+            color: #2c3e50;
+            font-size: 1.4rem;
+            font-weight: 600;
+        }
+
+        .card-content {
+            color: #555;
+            font-size: 1rem;
+            margin-bottom: 25px;
+        }
+
+        .action-btn {
+            padding: 12px 28px;
+            background: linear-gradient(135deg, #3498db, #2980b9);
+            color: white;
+            border: none;
+            border-radius: 50px;
+            font-size: 1rem;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .action-btn:hover {
+            background: linear-gradient(135deg, #2980b9, #1f639b);
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(52, 152, 219, 0.3);
+        }
+
+        .action-btn:active {
+            transform: translateY(-1px);
+        }
+
+        .contact-form {
+            max-width: 600px;
+            margin: 40px auto 0;
+            padding: 40px;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+        }
+
+        .form-group {
+            margin-bottom: 25px;
+        }
+
+        .form-label {
+            display: block;
+            margin-bottom: 8px;
+            color: #2c3e50;
+            font-weight: 500;
+        }
+
+        .form-input {
+            width: 100%;
+            padding: 15px;
+            border: 2px solid #e0e0e0;
+            border-radius: 10px;
+            font-size: 1rem;
+            transition: all 0.3s;
+        }
+
+        .form-input:focus {
+            outline: none;
+            border-color: #3498db;
+            box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.1);
+        }
+
+        .feature-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .feature-item {
+            padding: 12px 0;
+            padding-left: 35px;
+            position: relative;
+            color: #555;
+            transition: color 0.3s;
+        }
+
+        .feature-item:hover {
+            color: #3498db;
+        }
+
+        .feature-item::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: #2ecc71;
+            font-weight: bold;
+        }
+
+        .main-cursor {
+            position: fixed;
+            width: 32px;
+            height: 32px;
+            pointer-events: none;
+            z-index: 9999;
+            transition: transform 0.1s ease, opacity 0.2s ease;
+            filter: drop-shadow(0 0 2px rgba(0, 0, 0, 0.3));
+            opacity: 1;
+            transform: translate(-50%, -50%);
+        }
+
+        .cursor-hidden {
+            opacity: 0 !important;
+            visibility: hidden;
+        }
+
+        .cursor-trail {
+            position: fixed;
+            pointer-events: none;
+            z-index: 9998;
+            border-radius: 50%;
+            animation: trailFade 1s forwards;
+        }
+
+        @keyframes trailFade {
+            0% {
+                opacity: 0.8;
+                transform: scale(1);
+            }
+
+            100% {
+                opacity: 0;
+                transform: scale(0.5);
+            }
+        }
+
+        .sparkle {
+            position: fixed;
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: 9997;
+            animation: sparkleFloat 1s forwards;
+        }
+
+        @keyframes sparkleFloat {
+            0% {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+
+            100% {
+                opacity: 0;
+                transform: translateY(-20px) scale(0);
+            }
+        }
+
+        .wave {
+            position: fixed;
+            border: 2px solid;
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: 9996;
+            animation: waveExpand 1s forwards;
+        }
+
+        @keyframes waveExpand {
+            0% {
+                transform: scale(0);
+                opacity: 0.8;
+            }
+
+            100% {
+                transform: scale(2);
+                opacity: 0;
+            }
+        }
+
+        .steam-particle {
+            position: fixed;
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.7);
+            pointer-events: none;
+            z-index: 9995;
+            animation: steamFloat 2s forwards;
+        }
+
+        @keyframes steamFloat {
+            0% {
+                opacity: 0.8;
+                transform: translate(0, 0) scale(1);
+            }
+
+            100% {
+                opacity: 0;
+                transform: translate(var(--tx), var(--ty)) scale(0.5);
+            }
+        }
+
+        /* Инструкция */
+        .instruction {
+            text-align: center;
+            color: #7f8c8d;
+            padding: 15px;
+            background: rgba(255, 255, 255, 0.7);
+            border-radius: 10px;
+            margin: 20px 0;
+            border-left: 4px solid #3498db;
+        }
+
+        /* Футер */
+        footer {
+            text-align: center;
+            margin-top: 60px;
+            padding: 30px;
+            color: #7f8c8d;
+            font-size: 0.9rem;
+            border-top: 1px solid #eee;
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Демонстрация курсоров для сайта психолога</h1>
+            <p class="subtitle">
+                Выберите курсор из списка ниже. На фоне страницы вы увидите только кастомный курсор.
+                На интерактивных элементах (кнопках, форме) кастомный курсор скрывается и показывается стандартный.
+            </p>
+
+            <div class="cursor-selector">
+                <button class="cursor-btn" data-cursor="pen">
+                    <i class="fas fa-pen"></i> Ручка простая
+                </button>
+                <button class="cursor-btn" data-cursor="pen-trail">
+                    <i class="fas fa-magic"></i> Ручка со следом
+                </button>
+                <button class="cursor-btn" data-cursor="heart">
+                    <i class="fas fa-heart"></i> Сердце
+                </button>
+                <button class="cursor-btn" data-cursor="leaf">
+                    <i class="fas fa-leaf"></i> Зеленый листок
+                </button>
+                <button class="cursor-btn" data-cursor="drop">
+                    <i class="fas fa-tint"></i> Капля воды
+                </button>
+                <button class="cursor-btn" data-cursor="candle">
+                    <i class="fas fa-fire"></i> Пламя свечи
+                </button>
+                <button class="cursor-btn" data-cursor="feather">
+                    <i class="fas fa-feather-alt"></i> Легкое перо
+                </button>
+                <button class="cursor-btn" data-cursor="music">
+                    <i class="fas fa-music"></i> Нота/гитара
+                </button>
+                <button class="cursor-btn" data-cursor="coffee">
+                    <i class="fas fa-coffee"></i> Кружка кофе
+                </button>
+            </div>
+
+            <p class="instruction">
+                💡 Наведите на элементы ниже: на фоне - кастомный курсор, на кнопках/форме - стандартный системный.
+                Кастомный курсор полностью скрывается над интерактивными элементами.
+            </p>
+        </header>
+
+        <div class="content-section">
+            <h2 class="section-title">Интерактивные элементы для тестирования</h2>
+
+            <div class="interactive-elements">
+                <div class="interactive-card">
+                    <div class="card-header">
+                        <div class="card-icon">📅</div>
+                        <h3 class="card-title">Запись на консультацию</h3>
+                    </div>
+                    <p class="card-content">
+                        Первая консультация — бесплатно. Выберите удобное время и формат встречи.
+                    </p>
+                    <button class="action-btn">
+                        <span class="btn-icon">📝</span>
+                        Записаться онлайн
+                    </button>
+                </div>
+
+                <div class="interactive-card">
+                    <div class="card-header">
+                        <div class="card-icon">📚</div>
+                        <h3 class="card-title">Наши услуги</h3>
+                    </div>
+                    <ul class="feature-list">
+                        <li class="feature-item">Индивидуальная психотерапия</li>
+                        <li class="feature-item">Семейное консультирование</li>
+                        <li class="feature-item">Тренинги личностного роста</li>
+                        <li class="feature-item">Онлайн-консультации</li>
+                    </ul>
+                    <button class="action-btn">
+                        <span class="btn-icon">👁️</span>
+                        Подробнее об услугах
+                    </button>
+                </div>
+
+                <div class="interactive-card">
+                    <div class="card-header">
+                        <div class="card-icon">👥</div>
+                        <h3 class="card-title">О специалисте</h3>
+                    </div>
+                    <p class="card-content">
+                        Опыт работы — 10+ лет. Более 500 довольных клиентов.
+                        Сертифицированный психолог с международной практикой.
+                    </p>
+                    <button class="action-btn">
+                        <span class="btn-icon">📖</span>
+                        Читать отзывы
+                    </button>
+                </div>
+            </div>
+
+            <div class="contact-form">
+                <h3 class="card-title" style="text-align: center; margin-bottom: 30px;">Связаться с нами</h3>
+
+                <div class="form-group">
+                    <label class="form-label">Ваше имя</label>
+                    <input type="text" class="form-input" placeholder="Введите ваше имя">
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label">Email для связи</label>
+                    <input type="email" class="form-input" placeholder="example@email.com">
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label">Сообщение</label>
+                    <textarea class="form-input" rows="4" placeholder="Опишите ваш запрос..."></textarea>
+                </div>
+
+                <button class="action-btn" style="width: 100%; justify-content: center;">
+                    <span class="btn-icon">✉️</span>
+                    Отправить сообщение
+                </button>
+            </div>
+        </div>
+
+        <footer>
+            <p>Демонстрация курсоров для сайта психолога</p>
+            <p>Кастомный курсор скрывается на интерактивных элементах</p>
+        </footer>
+    </div>
+
+    <div class="main-cursor" id="mainCursor">
+        <div style="font-size: 32px; text-align: center;">✏️</div>
+    </div>
+
+    <script>
+        const cursors = {
+            'pen': {
+                icon: '✏️',
+                color: '#2c3e50',
+                trail: false,
+                effects: []
+            },
+            'pen-trail': {
+                icon: '🖋️',
+                color: '#8e44ad',
+                trail: true,
+                trailColor: 'rgba(142, 68, 173, 0.3)',
+                effects: ['sparkle']
+            },
+            'heart': {
+                icon: '❤️',
+                color: '#e74c3c',
+                trail: false,
+                effects: []
+            },
+            'leaf': {
+                icon: '🍃',
+                color: '#27ae60',
+                trail: true,
+                trailColor: 'rgba(39, 174, 96, 0.2)',
+                effects: []
+            },
+            'drop': {
+                icon: '💧',
+                color: '#3498db',
+                trail: false,
+                effects: ['wave']
+            },
+            'candle': {
+                icon: '🕯️',
+                color: '#f39c12',
+                trail: true,
+                trailColor: 'rgba(243, 156, 18, 0.2)',
+                effects: ['sparkle']
+            },
+            'feather': {
+                icon: '🪶',
+                color: '#95a5a6',
+                trail: true,
+                trailColor: 'rgba(149, 165, 166, 0.1)',
+                effects: []
+            },
+            'music': {
+                icon: '🎵',
+                color: '#9b59b6',
+                trail: false,
+                effects: ['wave']
+            },
+            'coffee': {
+                icon: '☕',
+                color: '#8b4513',
+                trail: true,
+                trailColor: 'rgba(139, 69, 19, 0.2)',
+                effects: ['steam']
+            }
+        };
+
+        let currentCursor = 'pen';
+        let lastX = 0;
+        let lastY = 0;
+        let lastTime = 0;
+        let mouseX = 0;
+        let mouseY = 0;
+        let isOverInteractiveElement = false;
+        let demoModeActive = false;
+        let demoInterval = null;
+
+        const mainCursor = document.getElementById('mainCursor');
+        const cursorBtns = document.querySelectorAll('.cursor-btn');
+        const interactiveElements = document.querySelectorAll(
+            'button, input, textarea, select, .interactive-card, .action-btn, .feature-item, .form-input, .cursor-btn'
+        );
+
+        function init() {
+            updateCursor();
+            setupEventListeners();
+            activateFirstCursor();
+            setupElementTracking();
+        }
+
+        function updateCursor() {
+            const cursor = cursors[currentCursor];
+            mainCursor.innerHTML = `<div style="font-size: 32px; text-align: center; color: ${cursor.color};">${cursor.icon}</div>`;
+            mainCursor.style.color = cursor.color;
+
+            if (isOverInteractiveElement) {
+                mainCursor.classList.add('cursor-hidden');
+            } else {
+                mainCursor.classList.remove('cursor-hidden');
+            }
+        }
+
+        function createTrail(x, y) {
+            const cursor = cursors[currentCursor];
+            if (!cursor.trail || isOverInteractiveElement) return;
+
+            const trail = document.createElement('div');
+            trail.className = 'cursor-trail';
+            trail.style.left = `${x}px`;
+            trail.style.top = `${y}px`;
+            trail.style.width = '20px';
+            trail.style.height = '20px';
+            trail.style.background = cursor.trailColor || 'rgba(52, 152, 219, 0.2)';
+            trail.style.animationDuration = `${0.5 + Math.random() * 0.5}s`;
+
+            document.body.appendChild(trail);
+            setTimeout(() => trail.remove(), 1000);
+        }
+
+        function createSparkle(x, y) {
+            if (isOverInteractiveElement) return;
+
+            const sparkle = document.createElement('div');
+            sparkle.className = 'sparkle';
+            sparkle.style.left = `${x + Math.random() * 20 - 10}px`;
+            sparkle.style.top = `${y + Math.random() * 20 - 10}px`;
+            sparkle.style.background = cursors[currentCursor].color;
+            document.body.appendChild(sparkle);
+            setTimeout(() => sparkle.remove(), 1000);
+        }
+
+        function createWave(x, y) {
+            if (isOverInteractiveElement) return;
+
+            const wave = document.createElement('div');
+            wave.className = 'wave';
+            wave.style.left = `${x}px`;
+            wave.style.top = `${y}px`;
+            wave.style.borderColor = cursors[currentCursor].color;
+            document.body.appendChild(wave);
+            setTimeout(() => wave.remove(), 1000);
+        }
+
+        function createSteam(x, y) {
+            if (isOverInteractiveElement) return;
+
+            for (let i = 0; i < 3; i++) {
+                setTimeout(() => {
+                    const steam = document.createElement('div');
+                    steam.className = 'steam-particle';
+                    steam.style.left = `${x + Math.random() * 10 - 5}px`;
+                    steam.style.top = `${y + Math.random() * 10 - 5}px`;
+                    steam.style.setProperty('--tx', `${(Math.random() - 0.5) * 20}px`);
+                    steam.style.setProperty('--ty', `${-20 - Math.random() * 10}px`);
+                    document.body.appendChild(steam);
+                    setTimeout(() => steam.remove(), 2000);
+                }, i * 100);
+            }
+        }
+
+        document.addEventListener('mousemove', (e) => {
+            mouseX = e.clientX;
+            mouseY = e.clientY;
+
+            checkIfOverInteractiveElement(e.target);
+
+            mainCursor.style.left = `${mouseX}px`;
+            mainCursor.style.top = `${mouseY}px`;
+
+            if (isOverInteractiveElement) {
+                mainCursor.classList.add('cursor-hidden');
+            } else {
+                mainCursor.classList.remove('cursor-hidden');
+
+                const now = Date.now();
+                const speed = Math.sqrt(
+                    Math.pow(mouseX - lastX, 2) +
+                    Math.pow(mouseY - lastY, 2)
+                );
+
+                if (now - lastTime > 30 && speed > 2 && cursors[currentCursor].trail) {
+                    createTrail(mouseX, mouseY);
+                    lastTime = now;
+
+                    const cursor = cursors[currentCursor];
+                    if (cursor.effects.includes('sparkle') && Math.random() > 0.7) {
+                        createSparkle(mouseX, mouseY);
+                    }
+                    if (cursor.effects.includes('wave') && Math.random() > 0.8) {
+                        createWave(mouseX, mouseY);
+                    }
+                    if (cursor.effects.includes('steam') && Math.random() > 0.9) {
+                        createSteam(mouseX, mouseY);
+                    }
+                }
+            }
+
+            lastX = mouseX;
+            lastY = mouseY;
+        });
+
+        function checkIfOverInteractiveElement(target) {
+            isOverInteractiveElement = false;
+
+            let element = target;
+            while (element && element !== document.body) {
+                if (
+                    element.classList && (
+                        element.classList.contains('interactive-card') ||
+                        element.classList.contains('action-btn') ||
+                        element.classList.contains('feature-item') ||
+                        element.classList.contains('form-input') ||
+                        element.classList.contains('cursor-btn') ||
+                        element.tagName === 'BUTTON' ||
+                        element.tagName === 'INPUT' ||
+                        element.tagName === 'TEXTAREA' ||
+                        element.tagName === 'SELECT'
+                    )
+                ) {
+                    isOverInteractiveElement = true;
+                    break;
+                }
+                element = element.parentElement;
+            }
+        }
+
+        function setupElementTracking() {
+            interactiveElements.forEach(element => {
+                element.addEventListener('mouseenter', () => {
+                    isOverInteractiveElement = true;
+                    mainCursor.classList.add('cursor-hidden');
+                });
+
+                element.addEventListener('mouseleave', (e) => {
+                    if (!e.relatedTarget || !isElementInteractive(e.relatedTarget)) {
+                        isOverInteractiveElement = false;
+                        mainCursor.classList.remove('cursor-hidden');
+                    }
+                });
+            });
+        }
+
+        function isElementInteractive(element) {
+            if (!element) return false;
+
+            return element.closest(
+                'button, input, textarea, select, .interactive-card, .action-btn, .feature-item, .form-input, .cursor-btn'
+            ) !== null;
+        }
+
+        function setupCursorSelection() {
+            cursorBtns.forEach(btn => {
+                btn.addEventListener('click', (e) => {
+                    e.preventDefault();
+
+                    cursorBtns.forEach(b => b.classList.remove('active'));
+                    btn.classList.add('active');
+
+                    currentCursor = btn.dataset.cursor;
+                    updateCursor();
+
+                    if (!isOverInteractiveElement) {
+                        createSparkle(mouseX, mouseY);
+                        mainCursor.style.transform = 'scale(1.3)';
+                        setTimeout(() => {
+                            mainCursor.style.transform = 'scale(1)';
+                        }, 200);
+                    }
+
+                    stopDemoMode();
+                });
+            });
+        }
+
+        function activateFirstCursor() {
+            cursorBtns[0].classList.add('active');
+        }
+
+        document.addEventListener('click', (e) => {
+            if (e.target.closest('.action-btn') || e.target.closest('.cursor-btn')) {
+                e.preventDefault();
+            }
+
+            if (!isOverInteractiveElement && !e.target.closest('.cursor-btn')) {
+                const cursor = cursors[currentCursor];
+
+                if (cursor.effects.includes('sparkle')) {
+                    for (let i = 0; i < 5; i++) {
+                        setTimeout(() => createSparkle(e.clientX, e.clientY), i * 50);
+                    }
+                }
+                if (cursor.effects.includes('wave')) {
+                    for (let i = 1; i <= 3; i++) {
+                        setTimeout(() => createWave(e.clientX, e.clientY), i * 100);
+                    }
+                }
+                if (cursor.effects.includes('steam')) {
+                    createSteam(e.clientX, e.clientY);
+                }
+            }
+        });
+
+        function setupEventListeners() {
+            setupCursorSelection();
+        }
+
+        function startDemoMode() {
+            if (demoModeActive) return;
+
+            demoModeActive = true;
+            const cursorKeys = Object.keys(cursors);
+            let index = cursorKeys.indexOf(currentCursor);
+
+            demoInterval = setInterval(() => {
+                index = (index + 1) % cursorKeys.length;
+                currentCursor = cursorKeys[index];
+
+                cursorBtns.forEach(btn => {
+                    btn.classList.remove('active');
+                    if (btn.dataset.cursor === currentCursor) {
+                        btn.classList.add('active');
+                    }
+                });
+
+                updateCursor();
+
+                if (!isOverInteractiveElement) {
+                    createSparkle(mouseX, mouseY);
+                }
+            }, 10000);
+        }
+
+        function stopDemoMode() {
+            if (demoInterval) {
+                clearInterval(demoInterval);
+                demoInterval = null;
+            }
+            demoModeActive = false;
+        }
+
+        setTimeout(() => {
+            startDemoMode();
+        }, 10000);
+
+        cursorBtns.forEach(btn => {
+            btn.addEventListener('click', stopDemoMode);
+        });
+
+        document.addEventListener('DOMContentLoaded', init);
+    </script>
+</body>
+
+</html>
